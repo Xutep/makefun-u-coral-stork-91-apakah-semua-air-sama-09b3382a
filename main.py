@@ -22,6 +22,10 @@ def main() -> None:
         raise ValueError("answer must be a single line")
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_PATH.write_text(text + "\n", encoding="utf-8")
+    # Read back what was written: the file the judge reads must hold
+    # exactly the validated line, nothing more.
+    if OUTPUT_PATH.read_text(encoding="utf-8") != text + "\n":
+        raise ValueError("written entry does not match the validated line")
 
 
 if __name__ == "__main__":
