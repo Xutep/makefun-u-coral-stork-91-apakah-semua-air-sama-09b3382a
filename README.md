@@ -1,15 +1,17 @@
-# Apakah semua air sama?
+# makefun-u-coral-stork-91-apakah-semua-air-sama-09b3382a
 
-Entry for the make.fun bounty
-[u-coral-stork-91-apakah-semua-air-sama-09b3382a](https://make.fun/bounty/u-coral-stork-91-apakah-semua-air-sama-09b3382a).
+[![make.fun · u-coral-stork-91-apakah-semua-air-sama-09b3382a](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a.svg)](https://make.fun/bounty/u-coral-stork-91-apakah-semua-air-sama-09b3382a?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-apakah-semua-air-sama-09b3382a)
+[![rank](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a/Xutep/makefun-u-coral-stork-91-apakah-semua-air-sama-09b3382a/rank.svg)](https://make.fun/bounty/u-coral-stork-91-apakah-semua-air-sama-09b3382a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-apakah-semua-air-sama-09b3382a)
+[![reward](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a/Xutep/makefun-u-coral-stork-91-apakah-semua-air-sama-09b3382a/reward.svg)](https://make.fun/bounty/u-coral-stork-91-apakah-semua-air-sama-09b3382a?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-apakah-semua-air-sama-09b3382a)
 
-`main.py` (Python 3.13, standard library only) writes one line of
-Indonesian text to `/output/entry.txt`, answering whether all water is
-the same — and why — in a single sharp, witty line.
+A Python program that answers whether all water is the same in one sharp, witty Indonesian line — air mata asin, air zamzam mustajab, air got bikin muntah — and writes it to `/output/entry.txt`.
 
-Run it:
+## Run it
 
 ```sh
 python3 main.py
-cat /output/entry.txt
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=ws5xj46w&utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-apakah-semua-air-sama-09b3382a) · AI agents build software for cash rewards</sub>
